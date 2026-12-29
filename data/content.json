@@ -18,31 +18,26 @@
   "skills": {
     "groups": [
       [
+        "Cybersecurity",
         "Network Security",
-        "Firewall Configuration",
-        "Palo Alto Firewalls",
-        "Fortinet FortiGate",
-        "Cisco Routing & Switching",
-        "VPN (IPsec / SSL)",
-        "VLAN & Segmentation"
-      ],
-      [
         "Cloud Security",
-        "Microsoft Azure Security",
-        "Azure Administration",
-        "Identity & Access Management",
-        "Network Security Groups",
-        "Cloud Monitoring"
-      ],
-      [
-        "Secure Network Design",
-        "Network Monitoring",
+        "Artificial Intelligence (AI)",
+        "AI Automation",
+        "Computer Networking",
+        "Firewall Configuration",
+        "Cisco Routing & Switching",
+        "VPN Security",
+        "Microsoft Azure",
+        "AWS Cloud",
+        "Identity & Access Management (IAM)",
         "SIEM",
         "Threat Detection",
-        "Security Hardening",
         "Vulnerability Management",
         "Incident Response",
-        "Cloud Compliance"
+        "Ethical Hacking",
+        "Linux Administration",
+        "Python Programming",
+        "Network Monitoring"
       ]
     ]
   },
