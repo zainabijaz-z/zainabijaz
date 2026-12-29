@@ -3,11 +3,17 @@
     "name": "Zainab Ijaz",
     "tag": "Hello, I’m",
     "roles": [
-      "Technology Innovator"
+      "Technology Innovator",
+      "AI & Technology Enthusiast",
+      "Aspiring Cybersecurity Professional",
+      "AI Automation Learner",
+      "Networking Enthusiast",
+      "Cloud Security Learner",
+      "Digital Innovation Explorer"
     ],
-    "lead": "I focus on cybersecurity analysis, network and cloud security, and practical security assessments. My work and hands-on labs span firewall administration, Microsoft Azure security, vulnerability assessment, infrastructure hardening and SIEM-based monitoring.",
+    "lead": "I'm Zainab Ijaz, an aspiring technology professional passionate about Artificial Intelligence, Cybersecurity, Networking, Cloud Computing, and Digital Innovation. I explore emerging technologies, develop practical skills, build projects, and share knowledge to contribute to a smarter and more secure digital future.",
     "tagline": "Exploring Technology. Creating Innovation. Building the Future.",
-    "photo": "assets/uploads/profile-v2.webp"
+    "photo": "assets/uploads/photo-1798552984632.webp"
   },
   "skills": {
     "groups": [
