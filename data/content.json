@@ -1,4 +1,31 @@
 {
+  "site": {
+    "monogram": "ZI",
+    "brand": "ZAINAB IJAZ",
+    "roleTitle": "Technology Innovator",
+    "heroPrimaryLabel": "View LinkedIn",
+    "heroSecondaryLabel": "Explore Ventures",
+    "heroContactLabel": "Contact Me",
+    "skillsLabel": "Expertise · Skills",
+    "aboutLabel": "Who I am",
+    "aboutHeading": "About Me",
+    "venturesLabel": "Products & Apps",
+    "venturesHeading": "Ventures",
+    "venturesSub": "Apps, automation platforms and digital products I have built.",
+    "projectsLabel": "Selected Work",
+    "projectsHeading": "Case Studies",
+    "projectsSub": "Selected network, cloud security and infrastructure case studies.",
+    "expLabel": "Career",
+    "expHeading": "Experience",
+    "certsLabel": "Credentials",
+    "certsHeading": "Certifications",
+    "contactLabel": "Let’s talk",
+    "footerExploreHeading": "Explore",
+    "footerCredsHeading": "Credentials",
+    "footerContactHeading": "Contact",
+    "footerContactLabel": "Contact me",
+    "copyright": "© 2026 Zainab Ijaz. All Rights Reserved."
+  },
   "profile": {
     "name": "Zainab Ijaz",
     "tag": "Hello, I’m",
@@ -44,6 +71,48 @@
   "about": {
     "text": "I'm Zainab Ijaz, an aspiring technology professional passionate about Artificial Intelligence, Cybersecurity, Networking, Cloud Computing, Cloud Security, and Digital Innovation. I am dedicated to exploring emerging technologies, developing practical skills, building innovative projects, and continuously expanding my knowledge. My vision is to become a highly skilled technology professional and contribute to creating a smarter, safer, and more innovative digital future."
   },
+  "ventures": [
+    {
+      "id": "autovia-venture",
+      "title": "Autovia",
+      "category": "AI Workflow Automation",
+      "status": "Live",
+      "summary": "A web and Windows desktop app that reads customer emails with AI, classifies priority and department, assigns tasks, and waits for human approval before sending replies.",
+      "body": "Autovia helps businesses handle daily customer inquiries and operations without manual sorting or missed follow-ups. It connects to a company's email inbox, uses Google Gemini AI to understand each message, detects whether it belongs to Sales, Support, Billing, or General, sets its priority, creates a tracked task for the right department, and prepares a ready-to-send reply draft. Nothing is ever sent automatically — an Owner or Manager reviews, edits if needed, and approves every reply first. Autovia also includes 8 built-in AI agents for research, daily briefings, lead follow-ups, meetings, documents, invoice reminders, HR summaries, and Q&A.",
+      "points": [
+        "IMAP email triage into Sales, Support, Billing, or General with priority levels",
+        "Mandatory human approval gate before any AI-drafted reply is sent via SMTP",
+        "8 built-in AI agents for daily business operations and Q&A",
+        "Self-hosted web platform (Docker) and Windows .exe desktop installer"
+      ],
+      "tools": [
+        "React",
+        "TypeScript",
+        "Electron",
+        "Node.js",
+        "PostgreSQL",
+        "Gemini AI"
+      ],
+      "tags": [
+        "AI Automation",
+        "Desktop App",
+        "SaaS",
+        "Workflow Engine",
+        "Human-in-the-Loop"
+      ],
+      "liveUrl": "",
+      "githubUrl": "",
+      "downloadUrl": "",
+      "ctaLabel": "Book a Demo",
+      "ctaWhatsapp": "https://wa.me/923068547780",
+      "ctaMessage": "Hi Zainab! I'd like to book a demo of Autovia (AI Workflow Automation platform). Please share available times.",
+      "videoUrl": "",
+      "videoFile": "",
+      "image": "assets/uploads/image-1798727441902.webp",
+      "alt": "Autovia AI workflow automation platform",
+      "hidden": false
+    }
+  ],
   "projects": [
     {
       "id": "autovia-mybnvn1h",
@@ -330,6 +399,51 @@
     "heading": "Get in Touch",
     "text": "Ready to discuss your security needs or explore partnership opportunities? Reach out and let's build something secure together.",
     "email": "zainabijaz6633@gmail.com",
-    "linkedin": "https://www.linkedin.com/in/zainabijaz02"
-  }
+    "linkedin": "https://www.linkedin.com/in/zainabijaz02",
+    "whatsapp": "https://wa.me/923068547780"
+  },
+  "socials": [
+    {
+      "id": "soc-instagram",
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/zainabijaz02/",
+      "hidden": false
+    },
+    {
+      "id": "soc-facebook",
+      "platform": "Facebook",
+      "url": "https://www.facebook.com/profile.php?id=61598209227022",
+      "hidden": false
+    },
+    {
+      "id": "soc-youtube",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/@ZainabIjaz02",
+      "hidden": false
+    },
+    {
+      "id": "soc-x",
+      "platform": "X",
+      "url": "https://x.com/ZainabIjaz02",
+      "hidden": false
+    },
+    {
+      "id": "soc-linkedin",
+      "platform": "LinkedIn",
+      "url": "https://www.linkedin.com/in/zainab-ijaz-mehar",
+      "hidden": false
+    },
+    {
+      "id": "soc-whatsapp",
+      "platform": "WhatsApp",
+      "url": "https://wa.me/923068547780",
+      "hidden": false
+    },
+    {
+      "id": "soc-github",
+      "platform": "GitHub",
+      "url": "https://github.com/zainabijaz02",
+      "hidden": false
+    }
+  ]
 }

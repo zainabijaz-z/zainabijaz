@@ -1,0 +1,19 @@
+{
+  "name": "zainab-ijaz-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio website and admin panel for Zainab Ijaz",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "build": "node -e \"console.log('Static site and Express server ready')\"",
+    "start": "node server.js",
+    "lint": "node --check server.js && node --check api/_lib/lib.js && node --check api/_lib/login.js && node --check api/_lib/logout.js && node --check api/_lib/gh.js && node --check api/login.js && node --check api/logout.js && node --check api/gh.js && node --check assets/js/admin.js && node --check tools/setup.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

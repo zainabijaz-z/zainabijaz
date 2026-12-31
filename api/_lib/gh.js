@@ -1,7 +1,7 @@
 // Server-side proxy to GitHub. The GitHub token lives only in Vercel env vars, never in the browser.
 const L = require('./lib');
 const OK_GET = /^\/contents\/data\/content\.json$/;
-const OK_PUT = /^\/contents\/(data\/content\.json|assets\/uploads\/[a-z0-9_.-]{1,80}\.(webp|png))$/;
+const OK_PUT = /^\/contents\/(data\/content\.json|assets\/uploads\/[a-z0-9_.-]{1,80}\.(webp|png|mp4|webm))$/;
 module.exports = async (req, res) => {
   try {
     if (!L.hasSession(req)) return L.send(res, 401, { error: 'Session expired. Please sign in again.' });
