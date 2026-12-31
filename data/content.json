@@ -154,6 +154,48 @@
       ],
       "image": "assets/uploads/project-4.webp",
       "alt": "AWS cloud compliance automation architecture showing AWS Config, Lambda, OPA policy evaluation, an S3 policy bucket and Systems Manager remediation"
+    },
+    {
+      "id": "autovia-mybnvn1h",
+      "title": "Autovia",
+      "category": "AI Workflow Automation",
+      "summary": "A web and Windows desktop app that automatically reads customer emails, sorts them by category and priority with AI, assigns tasks to the right team member, and waits for human approval before sending any reply.",
+      "meta": "Intelligent Automation. Smarter Business Operations.",
+      "tools": [
+        "React",
+        "TypeScript",
+        "Electron",
+        "Node.js",
+        "PostgreSQL",
+        "Gemini AI",
+        "Tailwind CSS",
+        "Docker"
+      ],
+      "body": "Autovia helps businesses handle daily customer inquiries and operations without manual sorting or missed follow-ups. It connects to a company's email inbox, uses Google Gemini AI to understand each message, detects whether it belongs to Sales, Support, Billing, or General, sets its priority, creates a tracked task for the right department, and prepares a ready-to-send reply draft. Nothing is ever sent to a customer automatically — an Owner or Manager reviews, edits if needed, and approves every reply first. Autovia also includes 8 built-in AI agents for web research, morning briefings, sales follow-ups, meeting scheduling and note summaries, business documents, overdue invoice reminders, HR CV summaries, and natural-language Q&A over live company data. It runs both on the web and as an installable Windows desktop app with encrypted credential storage, two-factor authentication, role-based access, and full audit history.",
+      "points": [
+        "Automatically fetches incoming customer emails via IMAP and classifies them into Sales, Support, Billing, or General with priority levels",
+        "Routes each inquiry into a department task and tracks progress across To Do, In Progress, and Done",
+        "Enforces a mandatory human approval gate before any AI-drafted email is sent via SMTP",
+        "Includes 8 built-in AI agents: Research, Daily Briefing, Lead Follow-up, Meetings & Calendar, Documents, Finance Reminders, HR Assistant, and Ask Your Business",
+        "Connects PostgreSQL/Supabase, Google Gemini AI, Email (IMAP/SMTP), Telegram alerts, and Google Calendar & Meet from one setup hub",
+        "Protects company data with OS Keychain / AES-256-GCM encryption, TOTP 2FA with recovery codes, Owner/Manager/Staff permissions, and immutable audit logs",
+        "Ships as a self-hosted web platform (Docker) and a Windows .exe desktop installer built automatically via GitHub Actions"
+      ],
+      "tags": [
+        "AI Automation",
+        "Full-Stack",
+        "Desktop App",
+        "Electron",
+        "Workflow Engine",
+        "Business Operations",
+        "PostgreSQL",
+        "Gemini API",
+        "Human-in-the-Loop",
+        "SaaS"
+      ],
+      "image": "assets/uploads/image-1798727441902.webp",
+      "hidden": false,
+      "alt": "Autovia"
     }
   ],
   "experience": [
