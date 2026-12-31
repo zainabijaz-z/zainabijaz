@@ -107,7 +107,7 @@
       "ctaWhatsapp": "https://wa.me/923068547780",
       "ctaMessage": "Hi Zainab! I'd like to book a demo of Autovia (AI Workflow Automation platform). Please share available times.",
       "videoUrl": "",
-      "videoFile": "",
+      "videoFile": "assets/uploads/autovia-demo.mp4",
       "image": "assets/uploads/autovia-cover.jpg",
       "alt": "Autovia AI workflow automation platform cover featuring email triage and human approval",
       "hidden": false
