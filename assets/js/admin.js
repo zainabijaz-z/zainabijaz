@@ -15,12 +15,12 @@ site:{n:'Site',one:1,f:[
   ['skillsLabel','Skills section label'],
   ['aboutLabel','About section label'],
   ['aboutHeading','About heading'],
-  ['venturesLabel','Ventures section label'],
-  ['venturesHeading','Ventures heading'],
-  ['venturesSub','Ventures subtitle'],
-  ['projectsLabel','Case Studies section label'],
-  ['projectsHeading','Case Studies heading'],
-  ['projectsSub','Case Studies subtitle'],
+  ['venturesLabel','Tech Innovations section label'],
+  ['venturesHeading','Tech Innovations heading'],
+  ['venturesSub','Tech Innovations subtitle'],
+  ['projectsLabel','Project Highlights section label'],
+  ['projectsHeading','Project Highlights heading'],
+  ['projectsSub','Project Highlights subtitle'],
   ['expLabel','Experience section label'],
   ['expHeading','Experience heading'],
   ['certsLabel','Certifications section label'],
@@ -42,8 +42,8 @@ profile:{n:'Profile',one:1,f:[
 ]},
 about:{n:'About',one:1,f:[['text','About text (blank line = new paragraph)','a']]},
 skills:{n:'Skills',one:1,f:[['groups','Skill groups: one group per line, skills separated by commas','g']]},
-ventures:{n:'Ventures',top:1,f:[
-  ['title','App / Venture name'],
+ventures:{n:'Tech Innovations',top:1,f:[
+  ['title','App / Innovation name'],
   ['category','Category (e.g. AI Workflow Automation)'],
   ['status','Status','s',VENTURE_STATUSES],
   ['summary','Short description','a'],
@@ -61,7 +61,7 @@ ventures:{n:'Ventures',top:1,f:[
   ['videoFile','OR upload a short demo video (.mp4 / .webm, max 2.8 MB)','v'],
   ['image','Cover image / screenshot','i']
 ]},
-projects:{n:'Case Studies',top:1,f:[
+projects:{n:'Project Highlights',top:1,f:[
   ['title','Title'],
   ['category','Category label (e.g. Cloud Security)'],
   ['summary','Short description','a'],
@@ -71,7 +71,7 @@ projects:{n:'Case Studies',top:1,f:[
   ['body','Details paragraph (Details button)','a'],
   ['points','Detail bullets (one per line)','l'],
   ['tags','Tags (comma separated)','c'],
-  ['image','Case study picture','i']
+  ['image','Project picture','i']
 ]},
 experience:{n:'Experience',top:1,f:[
   ['title','Role'],
@@ -93,7 +93,7 @@ contact:{n:'Contact',one:1,f:[
   ['text','Text','a'],
   ['email','Email'],
   ['linkedin','LinkedIn URL (https://)'],
-  ['whatsapp','Default WhatsApp for Venture buttons (https://wa.me/...) — not shown in Get in Touch']
+  ['whatsapp','Default WhatsApp for Tech Innovations buttons (https://wa.me/...) — not shown in Get in Touch']
 ]},
 socials:{n:'Social Links',labelKey:'platform',f:[
   ['platform','Platform','s',SOCIAL_PLATFORMS],
