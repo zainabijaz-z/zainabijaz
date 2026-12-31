@@ -109,13 +109,13 @@ function read(){return api('/contents/data/content.json').then(function(f){var d
 function put(path,content,msg,sha){return api('/contents/'+path,{method:'PUT',body:{message:msg,content:content,sha:sha}})}
 function commit(change,msg){return read().then(function(x){change(x.d);return put('data/content.json',b64(new TextEncoder().encode(JSON.stringify(x.d,null,2))),msg,x.sha).then(function(){data=x.d})})}
 function run(fn,done){if(busy)return;busy=true;say('Saving…');fn().then(function(){render();say(done)}).catch(function(e){say(e.message,true)}).then(function(){busy=false})}
-function uploadImg(file,key){if(!file)return Promise.resolve(null);return createImageBitmap(file).then(function(img){var k=Math.min(1,1200/img.width),c=document.createElement('canvas');c.width=Math.round(img.width*k);c.height=Math.round(img.height*k);c.getContext('2d').drawImage(img,0,0,c.width,c.height);var u=c.toDataURL('image/webp',.85),ext=u.indexOf('data:image/webp')===0?'webp':'png',p='assets/uploads/'+key+'-'+Date.now()+'.'+ext;return put(p,u.split(',')[1],'Upload picture').then(function(){return p})})}
-function uploadVid(file,key){if(!file)return Promise.resolve(null);
+function uploadImg(file,key){if(!file)return Promise.resolve(null);var sk=String(key||'image').toLowerCase().replace(/[^a-z0-9_-]/g,'')||'image';return createImageBitmap(file).then(function(img){var k=Math.min(1,1200/img.width),c=document.createElement('canvas');c.width=Math.round(img.width*k);c.height=Math.round(img.height*k);c.getContext('2d').drawImage(img,0,0,c.width,c.height);var u=c.toDataURL('image/webp',.85),ext=u.indexOf('data:image/webp')===0?'webp':'png',p='assets/uploads/'+sk+'-'+Date.now()+'.'+ext;return put(p,u.split(',')[1],'Upload picture').then(function(){return p})})}
+function uploadVid(file,key){if(!file)return Promise.resolve(null);var sk=String(key||'video').toLowerCase().replace(/[^a-z0-9_-]/g,'')||'video';
 var okType=/^video\/(mp4|webm)$/i.test(file.type)||/\.(mp4|webm)$/i.test(file.name||'');
 if(!okType)return Promise.reject(new Error('Only .mp4 or .webm video clips are supported.'));
 if(file.size>MAX_VIDEO_BYTES)return Promise.reject(new Error('Video file is too large (max 2.8 MB for direct upload). Upload bigger videos to YouTube or Loom and paste the link instead.'));
 var ext=(/\.webm$/i.test(file.name||'')||file.type==='video/webm')?'webm':'mp4';
-var p='assets/uploads/'+key+'-'+Date.now()+'.'+ext;
+var p='assets/uploads/'+sk+'-'+Date.now()+'.'+ext;
 return file.arrayBuffer().then(function(buf){return put(p,b64(new Uint8Array(buf)),'Upload video clip').then(function(){return p})})}
 var get={t:function(v){return v||''},a:function(v){return v||''},s:function(v){return v||''},l:function(v){return(v||[]).join('\n')},c:function(v){return(v||[]).join(', ')},g:function(v){return(v||[]).map(function(x){return x.join(', ')}).join('\n')}};
 var set={t:function(v){return v.trim()},a:function(v){return v.trim()},s:function(v){return v.trim()},l:function(v){return v.split('\n').map(function(x){return x.trim()}).filter(Boolean)},c:function(v){return v.split(',').map(function(x){return x.trim()}).filter(Boolean)},g:function(v){return v.split('\n').map(function(r){return set.c(r)}).filter(function(r){return r.length})}};

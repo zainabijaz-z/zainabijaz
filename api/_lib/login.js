@@ -3,7 +3,7 @@ module.exports = async (req, res) => {
   try {
     if (req.method !== 'POST' || !L.sameSite(req)) return L.send(res, 400, { error: 'Bad request.' });
     if (L.blocked(req)) return L.send(res, 429, { error: 'Too many attempts. Try again in 15 minutes.' });
-    const b = req.body || {};
+    const b = typeof req.body === 'string' ? JSON.parse(req.body || '{}') : (req.body || {});
     const pwOk = L.verifyPassword(b.password || '');
     const totp = process.env.ADMIN_TOTP_SECRET;
     if (!totp || !process.env.ADMIN_PASSWORD_HASH) return L.send(res, 500, { error: 'Admin is not configured: check Vercel environment variables.' });
