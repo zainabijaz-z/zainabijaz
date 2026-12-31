@@ -46,33 +46,6 @@
   },
   "projects": [
     {
-      "id": "project-1",
-      "title": "FortiGate SD-WAN Performance SLA",
-      "category": "Network Security",
-      "summary": "Performance SLA (WAN_SLA) that monitors WAN latency, jitter and packet loss to support SD-WAN failover.",
-      "meta": "WAN Link Monitoring & Failover Configuration",
-      "tools": [
-        "FortiGate",
-        "SD-WAN"
-      ],
-      "body": "Configured a Performance SLA named WAN_SLA to monitor WAN link quality using an active Ping probe to 8.8.8.8 across all SD-WAN members. The setup monitors latency, jitter and packet loss to help assess link health and support failover decisions.",
-      "points": [
-        "Active Ping probe targeting 8.8.8.8",
-        "Latency and jitter thresholds: 5 ms each",
-        "Packet-loss threshold: 0%; check interval: 500 ms",
-        "Failure / restore checks and static-route update action"
-      ],
-      "tags": [
-        "FortiGate",
-        "SD-WAN",
-        "Performance SLA",
-        "WAN Monitoring",
-        "Failover"
-      ],
-      "image": "assets/uploads/project-1.webp",
-      "alt": "FortiGate SD-WAN Performance SLA configuration showing WAN_SLA settings"
-    },
-    {
       "id": "autovia-mybnvn1h",
       "title": "Autovia",
       "category": "AI Workflow Automation",
@@ -113,6 +86,33 @@
       "image": "assets/uploads/image-1798727441902.webp",
       "hidden": false,
       "alt": "Autovia"
+    },
+    {
+      "id": "project-1",
+      "title": "FortiGate SD-WAN Performance SLA",
+      "category": "Network Security",
+      "summary": "Performance SLA (WAN_SLA) that monitors WAN latency, jitter and packet loss to support SD-WAN failover.",
+      "meta": "WAN Link Monitoring & Failover Configuration",
+      "tools": [
+        "FortiGate",
+        "SD-WAN"
+      ],
+      "body": "Configured a Performance SLA named WAN_SLA to monitor WAN link quality using an active Ping probe to 8.8.8.8 across all SD-WAN members. The setup monitors latency, jitter and packet loss to help assess link health and support failover decisions.",
+      "points": [
+        "Active Ping probe targeting 8.8.8.8",
+        "Latency and jitter thresholds: 5 ms each",
+        "Packet-loss threshold: 0%; check interval: 500 ms",
+        "Failure / restore checks and static-route update action"
+      ],
+      "tags": [
+        "FortiGate",
+        "SD-WAN",
+        "Performance SLA",
+        "WAN Monitoring",
+        "Failover"
+      ],
+      "image": "assets/uploads/project-1.webp",
+      "alt": "FortiGate SD-WAN Performance SLA configuration showing WAN_SLA settings"
     },
     {
       "id": "project-3",
