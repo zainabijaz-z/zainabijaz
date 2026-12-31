@@ -101,34 +101,6 @@
       "alt": "Azure cloud security lab showing virtual network, subnet, domain controller, workstation, Network Security Group, Azure Monitor Agent and Microsoft Sentinel"
     },
     {
-      "id": "project-2",
-      "title": "Enterprise Network Infrastructure",
-      "category": "Network Infrastructure",
-      "summary": "Multi-branch enterprise topology in GNS3 with ISP uplinks, firewalls, routing and switching.",
-      "meta": "Multi-Branch Network Design & Connectivity",
-      "tools": [
-        "GNS3",
-        "Routing & Switching"
-      ],
-      "body": "Designed and documented an enterprise network topology in GNS3, connecting multiple branch environments with ISP uplinks, centralized services, firewall infrastructure and cloud connectivity. The design illustrates a segmented, multi-site network with dedicated routing and switching paths.",
-      "points": [
-        "Multi-branch topology with redundant ISP connectivity",
-        "Branch routers, access switches and inter-site links",
-        "Firewall, NAT and centralized management components",
-        "Cloud, web-camera and branch service connectivity"
-      ],
-      "tags": [
-        "GNS3",
-        "Enterprise Networking",
-        "Routing",
-        "Switching",
-        "Firewall",
-        "Multi-Branch"
-      ],
-      "image": "assets/uploads/project-2.webp",
-      "alt": "Enterprise network infrastructure topology showing cloud connectivity, ISP links, firewalls, branch routers, switches, NAT and web cameras"
-    },
-    {
       "id": "autovia-mybnvn1h",
       "title": "Autovia",
       "category": "AI Workflow Automation",
@@ -169,6 +141,34 @@
       "image": "assets/uploads/image-1798727441902.webp",
       "hidden": false,
       "alt": "Autovia"
+    },
+    {
+      "id": "project-2",
+      "title": "Enterprise Network Infrastructure",
+      "category": "Network Infrastructure",
+      "summary": "Multi-branch enterprise topology in GNS3 with ISP uplinks, firewalls, routing and switching.",
+      "meta": "Multi-Branch Network Design & Connectivity",
+      "tools": [
+        "GNS3",
+        "Routing & Switching"
+      ],
+      "body": "Designed and documented an enterprise network topology in GNS3, connecting multiple branch environments with ISP uplinks, centralized services, firewall infrastructure and cloud connectivity. The design illustrates a segmented, multi-site network with dedicated routing and switching paths.",
+      "points": [
+        "Multi-branch topology with redundant ISP connectivity",
+        "Branch routers, access switches and inter-site links",
+        "Firewall, NAT and centralized management components",
+        "Cloud, web-camera and branch service connectivity"
+      ],
+      "tags": [
+        "GNS3",
+        "Enterprise Networking",
+        "Routing",
+        "Switching",
+        "Firewall",
+        "Multi-Branch"
+      ],
+      "image": "assets/uploads/project-2.webp",
+      "alt": "Enterprise network infrastructure topology showing cloud connectivity, ISP links, firewalls, branch routers, switches, NAT and web cameras"
     },
     {
       "id": "project-4",
