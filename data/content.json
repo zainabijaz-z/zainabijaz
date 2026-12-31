@@ -129,33 +129,6 @@
       "alt": "Enterprise network infrastructure topology showing cloud connectivity, ISP links, firewalls, branch routers, switches, NAT and web cameras"
     },
     {
-      "id": "project-4",
-      "title": "AWS Cloud Compliance Automation",
-      "category": "Cloud Security",
-      "summary": "AWS Config, Lambda and OPA workflow for compliance checks with automated remediation.",
-      "meta": "Policy Evaluation & Automated Remediation Architecture",
-      "tools": [
-        "AWS Cloud Services"
-      ],
-      "body": "Designed an AWS compliance workflow that detects resource configuration changes, evaluates custom security rules through AWS Lambda and OPA, and supports automated remediation with AWS Systems Manager.",
-      "points": [
-        "AWS Config change detection and custom rule trigger",
-        "Lambda-based policy evaluation using the OPA engine",
-        "Policy storage in Amazon S3 and evaluation against AWS resources",
-        "Systems Manager Automation for remediation actions"
-      ],
-      "tags": [
-        "AWS Config",
-        "AWS Lambda",
-        "OPA",
-        "Amazon S3",
-        "Systems Manager",
-        "Cloud Compliance"
-      ],
-      "image": "assets/uploads/project-4.webp",
-      "alt": "AWS cloud compliance automation architecture showing AWS Config, Lambda, OPA policy evaluation, an S3 policy bucket and Systems Manager remediation"
-    },
-    {
       "id": "autovia-mybnvn1h",
       "title": "Autovia",
       "category": "AI Workflow Automation",
@@ -196,6 +169,33 @@
       "image": "assets/uploads/image-1798727441902.webp",
       "hidden": false,
       "alt": "Autovia"
+    },
+    {
+      "id": "project-4",
+      "title": "AWS Cloud Compliance Automation",
+      "category": "Cloud Security",
+      "summary": "AWS Config, Lambda and OPA workflow for compliance checks with automated remediation.",
+      "meta": "Policy Evaluation & Automated Remediation Architecture",
+      "tools": [
+        "AWS Cloud Services"
+      ],
+      "body": "Designed an AWS compliance workflow that detects resource configuration changes, evaluates custom security rules through AWS Lambda and OPA, and supports automated remediation with AWS Systems Manager.",
+      "points": [
+        "AWS Config change detection and custom rule trigger",
+        "Lambda-based policy evaluation using the OPA engine",
+        "Policy storage in Amazon S3 and evaluation against AWS resources",
+        "Systems Manager Automation for remediation actions"
+      ],
+      "tags": [
+        "AWS Config",
+        "AWS Lambda",
+        "OPA",
+        "Amazon S3",
+        "Systems Manager",
+        "Cloud Compliance"
+      ],
+      "image": "assets/uploads/project-4.webp",
+      "alt": "AWS cloud compliance automation architecture showing AWS Config, Lambda, OPA policy evaluation, an S3 policy bucket and Systems Manager remediation"
     }
   ],
   "experience": [
