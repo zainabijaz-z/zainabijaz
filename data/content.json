@@ -73,34 +73,6 @@
       "alt": "FortiGate SD-WAN Performance SLA configuration showing WAN_SLA settings"
     },
     {
-      "id": "project-3",
-      "title": "Azure Cloud Security & Microsoft Sentinel",
-      "category": "Cloud Security",
-      "summary": "Azure lab with a domain controller and NSG, sending security telemetry to Microsoft Sentinel.",
-      "meta": "Azure Monitor Agent, Network Security & SIEM Integration",
-      "tools": [
-        "Microsoft Azure",
-        "Microsoft Sentinel"
-      ],
-      "body": "Built an Azure security lab with a virtual network and subnet containing a Windows Server domain controller and Windows workstation. Configured a Network Security Group for controlled access and used Azure Monitor Agent with a Data Collection Rule to send security telemetry to Microsoft Sentinel.",
-      "points": [
-        "Virtual network and subnet design (10.0.0.0/16 and 10.0.0.0/24)",
-        "Windows Server domain controller and Windows workstation",
-        "Network Security Group rules and RDP access control",
-        "Azure Monitor Agent and Data Collection Rule integration with Sentinel"
-      ],
-      "tags": [
-        "Azure",
-        "Cloud Security",
-        "NSG",
-        "Azure Monitor",
-        "Microsoft Sentinel",
-        "SIEM"
-      ],
-      "image": "assets/uploads/project-3.webp",
-      "alt": "Azure cloud security lab showing virtual network, subnet, domain controller, workstation, Network Security Group, Azure Monitor Agent and Microsoft Sentinel"
-    },
-    {
       "id": "autovia-mybnvn1h",
       "title": "Autovia",
       "category": "AI Workflow Automation",
@@ -141,6 +113,34 @@
       "image": "assets/uploads/image-1798727441902.webp",
       "hidden": false,
       "alt": "Autovia"
+    },
+    {
+      "id": "project-3",
+      "title": "Azure Cloud Security & Microsoft Sentinel",
+      "category": "Cloud Security",
+      "summary": "Azure lab with a domain controller and NSG, sending security telemetry to Microsoft Sentinel.",
+      "meta": "Azure Monitor Agent, Network Security & SIEM Integration",
+      "tools": [
+        "Microsoft Azure",
+        "Microsoft Sentinel"
+      ],
+      "body": "Built an Azure security lab with a virtual network and subnet containing a Windows Server domain controller and Windows workstation. Configured a Network Security Group for controlled access and used Azure Monitor Agent with a Data Collection Rule to send security telemetry to Microsoft Sentinel.",
+      "points": [
+        "Virtual network and subnet design (10.0.0.0/16 and 10.0.0.0/24)",
+        "Windows Server domain controller and Windows workstation",
+        "Network Security Group rules and RDP access control",
+        "Azure Monitor Agent and Data Collection Rule integration with Sentinel"
+      ],
+      "tags": [
+        "Azure",
+        "Cloud Security",
+        "NSG",
+        "Azure Monitor",
+        "Microsoft Sentinel",
+        "SIEM"
+      ],
+      "image": "assets/uploads/project-3.webp",
+      "alt": "Azure cloud security lab showing virtual network, subnet, domain controller, workstation, Network Security Group, Azure Monitor Agent and Microsoft Sentinel"
     },
     {
       "id": "project-2",
